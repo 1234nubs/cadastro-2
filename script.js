@@ -1,0 +1,1 @@
+document.getElementById('f').onsubmit=e=>{e.preventDefault();m.textContent='✅ Dados enviados com sucesso!';};
